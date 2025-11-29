@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "titulo": "El Nombre del Viento",
+        "categoria": "Fantasía",
+        "descripcion": "La historia de Kvothe.",
+        "imagen": "https:\/\/picsum.photos\/seed\/f1\/400\/260"
+    },
+    {
+        "id": 2,
+        "titulo": "Dune",
+        "categoria": "Ciencia Ficción",
+        "descripcion": "Ecología y política en Arrakis.",
+        "imagen": "https:\/\/picsum.photos\/seed\/sf1\/400\/260"
+    },
+    {
+        "id": 3,
+        "titulo": "1984",
+        "categoria": "Distopía",
+        "descripcion": "Vigilancia y control.",
+        "imagen": "https:\/\/picsum.photos\/seed\/d1\/400\/260"
+    },
+    {
+        "id": 4,
+        "titulo": "El Hobbit",
+        "categoria": "Fantasía",
+        "descripcion": "Aventura de Bilbo.",
+        "imagen": "https:\/\/picsum.photos\/seed\/f2\/400\/260"
+    },
+    {
+        "id": 5,
+        "titulo": "Fundación",
+        "categoria": "Ciencia Ficción",
+        "descripcion": "Psicohistoria y colapso imperial.",
+        "imagen": "https:\/\/picsum.photos\/seed\/sf2\/400\/260"
+    },
+    {
+        "id": 6,
+        "titulo": "El Código Da Vinci",
+        "categoria": "Misterio",
+        "descripcion": "Simbolismo y acertijos.",
+        "imagen": "https:\/\/picsum.photos\/seed\/m1\/400\/260"
+    },
+    {
+        "id": 7,
+        "titulo": "Cien Años de Soledad",
+        "categoria": "Realismo Mágico",
+        "descripcion": "Los Buendía en Macondo.",
+        "imagen": "https:\/\/picsum.photos\/seed\/rm1\/400\/260"
+    },
+    {
+        "id": 8,
+        "titulo": "Evelyn Hugo",
+        "categoria": "Contemporánea",
+        "descripcion": "Fama y secretos.",
+        "imagen": "https:\/\/picsum.photos\/seed\/c1\/400\/260"
+    }
+]
